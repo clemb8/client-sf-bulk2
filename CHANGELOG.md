@@ -8,6 +8,23 @@
 > credentials. Commits follow Conventional Commits from that point, so a pinned
 > generator can be reintroduced later if wanted.
 
+### Unreleased
+
+Security dependency update. No source change under `src/`.
+
+- fix: raise the `axios` floor to `^1.22.0`, which requires
+  `follow-redirects ^1.16.2`. Earlier `follow-redirects` 1.16.x could keep
+  credential headers across a cross-origin redirect (GHSA advisories against
+  `>=1.16.0 <=1.16.1`); this library sends the Salesforce access token in
+  `Authorization`.
+- chore: bump dev dependencies to clear `npm audit` findings: `vitest` and
+  `@vitest/coverage-v8` 5.1.2 (`@vitest/mocker`, `vite`), `eslint` 10.16.0
+  (`minimatch`, `cross-spawn`), `typescript-eslint` 8.74.0, plus in-range
+  lockfile fixes for `markdown-it`, `brace-expansion` and `source-map-js`.
+- Known remaining: `typedoc` 0.28.20 pins `minimatch ^10`, still flagged
+  moderate. Forcing `minimatch` 11 breaks `npm run docs`; typedoc is local
+  docs tooling over our own sources, so it is left until typedoc moves.
+
 ### 0.9.1 (2026-09-12)
 
 Discoverability release. No runtime change: `git diff` reports no non-comment
