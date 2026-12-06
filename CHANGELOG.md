@@ -8,7 +8,7 @@
 > credentials. Commits follow Conventional Commits from that point, so a pinned
 > generator can be reintroduced later if wanted.
 
-### Unreleased
+### 0.9.2 (2026-12-06)
 
 Security dependency update. No source change under `src/`.
 

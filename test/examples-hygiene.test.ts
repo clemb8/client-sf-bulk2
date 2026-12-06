@@ -33,7 +33,7 @@ function findRepoRoot(start: string): string {
 
 const REPO_ROOT = findRepoRoot(process.cwd());
 const EXAMPLES_ROOT = join(REPO_ROOT, "examples");
-const CURRENT_LIBRARY_RANGE = "^0.9.1";
+const CURRENT_LIBRARY_RANGE = "^0.9.2";
 
 interface ExampleProject {
   readonly dir: string;
