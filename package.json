@@ -49,16 +49,16 @@
   "license": "MIT",
   "devDependencies": {
     "@types/node": "^22.20.2",
-    "@vitest/coverage-v8": "^5.0.0",
-    "eslint": "^10.10.0",
+    "@vitest/coverage-v8": "^5.1.2",
+    "eslint": "^10.16.0",
     "nock": "^14.0.17",
     "typedoc": "^0.28.20",
     "typescript": "^6.0.3",
-    "typescript-eslint": "^8.70.0",
-    "vitest": "^5.0.0"
+    "typescript-eslint": "^8.74.0",
+    "vitest": "^5.1.2"
   },
   "dependencies": {
-    "axios": "^1.20.0"
+    "axios": "^1.22.0"
   },
   "engines": {
     "node": ">=20.19.0"
